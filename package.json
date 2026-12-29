@@ -9,6 +9,6 @@
     "release": "scripts/release.sh"
   },
   "devDependencies": {
-    "web-ext": "^10.5.0"
+    "web-ext": "^10.10.0"
   }
 }
